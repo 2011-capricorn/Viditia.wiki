@@ -6,22 +6,22 @@
 
 4. -Beyonce or Black Sabbath? ---> Beyonce or Black Sabbath
 
-1. -Summer or Winter? ---> Summer or Winter
+5. -Summer or Winter? ---> Summer or Winter
 
-1. -Right or Left Handed? ---> Right or Left
+6. -Right or Left Handed? ---> Right or Left
 
-1. -Yes or no? ---> Yes or No
+7. -Yes or no? ---> Yes or No
 
-1. -Starbucks or Dunkin? ---> Starbucks or Dunkin
+8. -Starbucks or Dunkin? ---> Starbucks or Dunkin
 
-1. -Politics? ---> Yes or No
+9. -Politics? ---> Yes or No
 
-1. -Football or Futbol? ---> Football or Futbol
+10. -Football or Futbol? ---> Football or Futbol
 
-1. -Coffee or Tea? ---> Coffee or Tea
+11. -Coffee or Tea? ---> Coffee or Tea
 
-1. -Beach or Mountains? ---> Beach or Mountains
+12. -Beach or Mountains? ---> Beach or Mountains
 
-1. -Car or Truck? ---> Car or Truck
+13. -Car or Truck? ---> Car or Truck
 
-1. -C
+14. -Breakfast or Dinner? ---> Breakfast or Dinner
