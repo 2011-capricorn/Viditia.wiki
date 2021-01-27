@@ -9,7 +9,6 @@ You will be building an application for creating graphs based on an existing spr
   - Select the appropriate rows and columns to visualize
   - Create a bar or line chart based on the data
 
-
 ## Stretch Goals
 
 - Users can
@@ -19,6 +18,8 @@ You will be building an application for creating graphs based on an existing spr
   - plot 3 or more columns.
   - save their created graphs
   - share their created graphs
+  - take part of daily polls
+    - can view poll statistics of the previous day 
 
 ## Technical Challenges
 
