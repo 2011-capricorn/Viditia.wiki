@@ -1,0 +1,1 @@
+Stack: Firebase, Express, Node, React, Redux, D3, Material UI Or Semantic UI
