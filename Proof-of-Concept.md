@@ -1,3 +1,10 @@
+# Ideas
+
+- Social media but for random polls
+  - Venmo-like: user can create and answer polls based off friends/other authenticated users
+- Public interaction where users can view recent upload graphs/spreadsheets
+  - 
+
 ## Overview
 
 You will be building an application for creating graphs based on an existing spreadsheet (tsv, csv, .xls)
