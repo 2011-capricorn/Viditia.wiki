@@ -3,7 +3,6 @@
 - Social media but for random polls
   - Venmo-like: user can create and answer polls based off friends/other authenticated users
 - Public interaction where users can view recent upload graphs/spreadsheets
-  - 
 
 ## Overview
 
