@@ -27,7 +27,7 @@
   - Just be in the zoom if you are working on something after hours.
   - Schedules:
     - Gerald: I sleep, eat (sometimes), and code. Available all day. PST
-    - Aram: "I am a bum." Begins to shut down around 9pm CST. Available all day. CST
+    - Aram: Begins to shut down around 9pm CST. Available all day. CST
     - Derek: Walking/off screen time. Willing to work after hours. EST
     - Randy: Flexible for weekdays. Most likely not available for the weekends. CST
 
