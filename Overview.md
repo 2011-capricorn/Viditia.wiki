@@ -4,7 +4,7 @@
 - Venmo-like: user can create and answer polls based off friends/other authenticated users
 - Public interaction where users can view recent upload graphs/spreadsheets
 
-## Overview
+## Proof of Concept
 
 An application where guests and users can participate, visualize and interact with data from polls in a fun and clever way.
 
