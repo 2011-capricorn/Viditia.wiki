@@ -11,6 +11,11 @@ Please refer to the links on the side to view our Proof on Concept and Social No
 ## Extra Resources:
 
 - [Commit format](http://karma-runner.github.io/4.0/dev/git-commit-msg.html)
+- Firebase:
+  - [Realtime DB](https://firebase.google.com/docs/database)
+  - [Hosting](https://firebase.google.com/docs/hosting)
+  - [Playlist for all Firebase needs](https://www.youtube.com/playlist?list=PL0vfts4VzfNj28Xp5kmNAdIqABNGhTzKF)
+  - [Hosting and using the db](https://www.youtube.com/watch?v=VqgTr-nd7Cg&t=9539s&ab_channel=CleverProgrammer)
 - D3 w/ React:
   - [pluralsight: D3 inside React](https://www.pluralsight.com/guides/using-d3.js-inside-a-react-app)
   - [freecodecamp: Getting started with react and D3](https://www.freecodecamp.org/news/how-to-get-started-with-d3-and-react-c7da74a5bd9f/)
