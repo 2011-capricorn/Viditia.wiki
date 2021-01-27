@@ -35,6 +35,7 @@ An application where guests and users can participate, visualize and interact wi
 - Share Poll via third party Social Media
 - Oauth
 - Filtering "main feed"
+- Custom answer questions
 
 ## Technical Challenges
 
