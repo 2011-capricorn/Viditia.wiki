@@ -2,6 +2,7 @@
 
 - What does this group do when two or more members disagree (ex. on a technical approach, a technology choice, etc)?
   - Bring it to the group, allow others mediate the disagreement/discussion
+  - If 50/50, bring in Leslie
 
 - What does this group do when a member is frustrated?
   - Over communicate. Let the team know.
