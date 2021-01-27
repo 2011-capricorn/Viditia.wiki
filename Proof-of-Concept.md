@@ -20,6 +20,7 @@ You will be building an application for creating graphs based on an existing spr
   - share their created graphs
   - take part of daily polls
     - can view poll statistics of the previous day 
+  - chat with other collaborates/admins/business owners real-time
 
 ## Technical Challenges
 
