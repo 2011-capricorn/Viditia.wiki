@@ -11,4 +11,7 @@ Please refer to the links on the side to view our Proof on Concept and Social No
 ## Extra Resources:
 
 - [Commit format](http://karma-runner.github.io/4.0/dev/git-commit-msg.html)
+- [freecodecamp: Getting started with react and D3](https://www.freecodecamp.org/news/how-to-get-started-with-d3-and-react-c7da74a5bd9f/)
+- [React D3 Library](https://react-d3-library.github.io/)
+- [Medium: D3 with React](https://medium.com/@Elijah_Meeks/interactive-applications-with-react-d3-f76f7b3ebc71)
 - [Recharts](http://recharts.org/en-US)
