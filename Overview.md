@@ -8,6 +8,10 @@
 
 _An application where guests and users can participate, visualize and interact with data from polls in a fun and clever way._
 
+## Tech Stack
+
+Stack: Firebase, Express, Node, React, Redux, D3, Material UI Or Semantic UI
+
 ## MVP
 
 - Your users should be able to:
