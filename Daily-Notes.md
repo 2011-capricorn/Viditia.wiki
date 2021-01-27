@@ -1,0 +1,10 @@
+1.27.21 - Day 1
+-Todays Plan
+  - Plan to flesh out big idea of project
+  - add social contract and proof of concept
+  - make schemas 
+
+-Tomorrows Plan
+  -Build Schemas
+  -Build wireframe
+  -Seed data
