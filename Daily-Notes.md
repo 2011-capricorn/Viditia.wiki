@@ -3,8 +3,10 @@
   - Plan to flesh out big idea of project
   - add social contract and proof of concept
   - make schemas 
+  **- add 10 questions**
+  **- get to know firebase **
 
 -Tomorrows Plan
-  -Build Schemas
-  -Build wireframe
-  -Seed data
+  - Build Schemas
+  - Build wireframe
+  - Seed data
