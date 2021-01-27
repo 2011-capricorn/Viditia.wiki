@@ -6,7 +6,7 @@
 
 ## Proof of Concept
 
-An application where guests and users can participate, visualize and interact with data from polls in a fun and clever way.
+_An application where guests and users can participate, visualize and interact with data from polls in a fun and clever way._
 
 ## MVP
 
