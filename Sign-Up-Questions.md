@@ -26,6 +26,6 @@ D 13. -Car or Truck? ---> Car or Truck
 
 14. -Breakfast or Dinner? ---> Breakfast or Dinner
 
-D G 15. -Are you religious? ---> Yes or No
+D 15. -Are you religious? ---> Yes or No
 
 D G 16. -Do you like to travel? ---> Yes or No
