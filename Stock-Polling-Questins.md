@@ -61,11 +61,7 @@ Additional questions
 
 
 - Best Wayans? ---> Damon or Not Damon
-
 - Starbucks or Dunkin? ---> Starbucks or Dunkin
-
 - Politics? ---> Yes or No
-
 - Car or Truck? ---> Car or Truck
-
 - Are you religious? ---> Yes or No
