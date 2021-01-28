@@ -4,6 +4,9 @@
   - Start wireframe
   - Firebase
   - Start Schemas
+- mid day Plan
+  - Discuss Firebase(Together)
+  - make Schemas (Together)
  
 
 1.27.21 - Day 1
