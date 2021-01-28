@@ -2,7 +2,7 @@
 
 Questions can be A-B, A-B-C, or A-B-C-D
 
-(vvv Whoever wrote these, add name here vvv)
+(vvv Randy vvv)
 
 - Hot Cheetos or regular Cheetos 
 - New York pizza or Chicago pizza
@@ -18,6 +18,14 @@ Questions can be A-B, A-B-C, or A-B-C-D
 (vvv Derek vvv)
 (Note: If we have the answers be numbers, we can represent any amount of unique answers with a line graph)
 
-- How much do you trust your government 1-10
-- I tend to believe everything I read in an article or see in the news 1-10
+- How much do you trust your government? 1-10
+- I tend to believe everything I read in an article or see in the news. 1-10
 - What age were you in your oldest memory? 1-10
+- What is your realistic target salary or yearly income? (integer response)
+- (On a 1-10 number line): I spend much of my time (1 dwelling on the past), (5 grounded in the present), (10 fearing the future)
+- How many friends do you share personal time with on a consistent weekly basis? (integer response)
+- Overall, I am proud of the person I am and what I've accomplished in life. 1-10
+- How old were you at the time of your first kiss?
+- How many countries have you been to? (10 === 10 or more) 1-10
+- (On a 1-10 number line): When I think about my body, I (1 wish I could lose weight), (5 feel satisfied with the way it is), (10 wish I could gain muscle)
+- - - - - - - - - - - - - - - - - - 
