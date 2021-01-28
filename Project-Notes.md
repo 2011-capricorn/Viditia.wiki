@@ -13,6 +13,11 @@ Daily Notes
     - Single Poll
   - Discuss Firebase(Together)
   - make Schemas (Together)
+- Tonight
+  - Aram: Look/researching into integrating Material UI for navbar 
+  - Derek: light firebase reaserch
+  - Gerald: Firebase auth Firebase Store research
+  - Randy: FireStore research + schema startup
  
 
 1.27.21 - Day 1
