@@ -30,3 +30,16 @@ Questions can be A-B, A-B-C, A-B-C-D, or any integer answer.
 - How many countries have you been to? (10 === 10 or more) 1-10
 - (On a 1-10 number line): When I think about my body, I (1 wish I could lose weight), (5 feel satisfied with the way it is), (10 wish I could gain muscle)
 - - - - - - - - - - - - - - - - - - 
+(vvv Gerald vvv)
+
+- What element would you like to control? --> Air, water, earth, fire
+- Red pill or blue pill?
+- What house would you be a part of in Hogwarts? --> Gryffindor (courageous), Hufflepuff (loyal), Ravenclaw (wise), Slytherin (cunning)
+- Color of your lightsaber? --> Red, Green, Blue, Purple
+- Number of states visited, 1-50.
+- How many times do you cook a week?
+- Weekly average time (hours) exercising?
+- Ideal number of children. 
+- Average time (hours) sleeping. (Make sure it's capped at 24)
+- Evens or odds?
+- - - - - - - - - - - - - - - - - - 
