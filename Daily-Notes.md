@@ -5,6 +5,10 @@
   - Firebase
   - Start Schemas
 - mid day Plan
+  - Wireframe(together)
+    - Single Poll
+    - Home Page
+    -
   - Discuss Firebase(Together)
   - make Schemas (Together)
  
