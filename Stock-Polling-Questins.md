@@ -1,7 +1,8 @@
 40 Questions?
 
-Questions can be A-B, A-B-C, or A-B-C-D
+Questions can be A-B, A-B-C, A-B-C-D, or any integer answer.
 
+- - - - - - - - - - - - - - - - - -
 (vvv Randy vvv)
 
 - Hot Cheetos or regular Cheetos 
