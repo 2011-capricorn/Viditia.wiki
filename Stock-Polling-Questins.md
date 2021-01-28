@@ -43,3 +43,16 @@ Questions can be A-B, A-B-C, A-B-C-D, or any integer answer.
 - Average time (hours) sleeping. (Make sure it's capped at 24)
 - Evens or odds?
 - - - - - - - - - - - - - - - - - - 
+(vvv Aram vvv)
+- Bold or beautiful? --> Bold, Beautiful 
+- Breakfast, lunch, or dinner? --> Breakfast, Lunch, Dinner
+- Lightning or thunder? --> Lightning, Thunder
+- Ruler or leader? --> Ruler, Leader
+- What came first: the chicken or the egg? --> Chicken, Egg
+- Is the glass half-empty or half-full? --> Half-Empty, Half-Full
+- Superman or Batman? --> Superman, Batman
+- Do you write in cursive? --> Yes, No
+- Can you juggle? --> Yes, No
+- Which one doesn't have a mustache? --> King of Spades, King of Diamonds, King of Hearts, King of Clubs?
+- Waffle, french toast, or pancakes? --> Waffles, French Toast, Pancakes
+- Are you left or right handed? --> Left, Right
