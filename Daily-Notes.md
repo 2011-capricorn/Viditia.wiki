@@ -1,3 +1,10 @@
+1.28.21 - Day 2
+- Todays Plan
+  - Start wireframe
+  - Firebase
+  - Start Schemas
+ 
+
 1.27.21 - Day 1
 - Todays Plan
   - Plan to flesh out big idea of project
