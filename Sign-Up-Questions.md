@@ -1,4 +1,4 @@
-D G 1. -Cheeseburger or hotdog? ---> Cheeseburger or Hotdog
+R D G 1. -Cheeseburger or hotdog? ---> Cheeseburger or Hotdog
 
 G 2. -Best Wayans? ---> Damon or Not Damon
 
