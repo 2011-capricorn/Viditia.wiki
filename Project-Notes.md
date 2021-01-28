@@ -1,3 +1,7 @@
+Notes
+
+
+Daily Notes
 1.28.21 - Day 2
 - Todays Plan
   - Website Color Schemes(Primary/Secondary)
