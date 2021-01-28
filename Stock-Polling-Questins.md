@@ -56,3 +56,16 @@ Questions can be A-B, A-B-C, A-B-C-D, or any integer answer.
 - Which one doesn't have a mustache? --> King of Spades, King of Diamonds, King of Hearts, King of Clubs?
 - Waffle, french toast, or pancakes? --> Waffles, French Toast, Pancakes
 - Are you left or right handed? --> Left, Right
+---
+Additional questions
+
+
+- Best Wayans? ---> Damon or Not Damon
+
+- Starbucks or Dunkin? ---> Starbucks or Dunkin
+
+- Politics? ---> Yes or No
+
+- Car or Truck? ---> Car or Truck
+
+- Are you religious? ---> Yes or No
