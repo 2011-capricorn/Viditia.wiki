@@ -20,7 +20,7 @@ Questions can be A-B, A-B-C, A-B-C-D, or any integer answer.
 (Note: If we have the answers be numbers, we can represent any amount of unique answers with a line graph)
 
 - How much do you trust your government? 1-10
-- I tend to believe everything I read in an article or see in the news. 1-10
+- I believe that what I read in the news is true. 1-10
 - What age were you in your oldest memory? 1-10
 - What is your realistic target salary or yearly income? (integer response)
 - (On a 1-10 number line): I spend much of my time (1 dwelling on the past), (5 grounded in the present), (10 fearing the future)
