@@ -12,6 +12,7 @@ Please refer to the links on the side to view our Proof on Concept and Social No
 
 - [Commit format](http://karma-runner.github.io/4.0/dev/git-commit-msg.html)
 - Firebase:
+  - [Firebase Auth Playlist](https://www.youtube.com/playlist?list=PL4cUxeGkcC9jUPIes_B8vRjn1_GaplOPQ)
   - [Realtime DB](https://firebase.google.com/docs/database)
   - [Hosting](https://firebase.google.com/docs/hosting)
   - [Playlist for all Firebase needs](https://www.youtube.com/playlist?list=PL0vfts4VzfNj28Xp5kmNAdIqABNGhTzKF)
