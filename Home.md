@@ -24,4 +24,3 @@ Please refer to the links on the side to view our Proof on Concept and Social No
   - [Medium: D3 with React](https://medium.com/@Elijah_Meeks/interactive-applications-with-react-d3-f76f7b3ebc71)
 - [Recharts](http://recharts.org/en-US)
 - [Material UI](https://material-ui.com/)
-- [Semantic UI React](https://react.semantic-ui.com/)
