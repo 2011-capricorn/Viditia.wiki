@@ -10,7 +10,7 @@ _An application where guests and users can participate, visualize and interact w
 
 ## Tech Stack
 
-Stack: Firebase, Express, Node, React, Redux, D3, Material UI Or Semantic UI
+Stack: Firebase, Express, Node, React, Redux, D3, Material UI
 
 ## MVP
 
