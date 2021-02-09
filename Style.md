@@ -2,7 +2,7 @@
 
 - [Master Wireframe](https://files.slack.com/files-pri/T024FPYBQ-F01LFFKFDB6/master_wireframe.jpg)
 
-- [Coolors.io](https://coolors.co/326273-dcdee5-ff4747)
+- [Coolors.io](https://coolors.co/326273-dcdee5-ff4747-8f7aa3)
 
   - Primary: #326273
   - Seconday: #dcdee5
