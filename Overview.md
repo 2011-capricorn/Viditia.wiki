@@ -15,24 +15,23 @@ Stack: Firebase, Express, Node, React, Redux, D3, Material UI
 ## MVP
 
 - Your users should be able to:
-  - view past / stock polls
   - Create new polls
   - Vote in active polls
+  - Interact / Filter polls via voter's personal interests / traits
   - Delete their polls but NOT edit
-  - Filter their feed via past & active polls
 
 - Your guests should be able to:
-  - view past / stock polls
   - Signup: Their account info + sign up poll
 
 - Everyone should be able to:
-  - Interact / Filter polls via voter's personal interests / traits
+  - view past / stock polls
   - See a "main feed" of randomized list of past user and stock polls
 
 - Deployment via Firebase
 
 ## Stretch Goals
 
+- Filter their feed via past & active polls
 - Admin tools
 - Live Chat
 - Likes / Comments
