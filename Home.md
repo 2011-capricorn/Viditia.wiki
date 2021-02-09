@@ -15,7 +15,7 @@ Please refer to the links on the side to view our Proof on Concept and Social No
   - [React Redux Firebase](https://react-redux-firebase.com/docs/getting_started.html)
   - [Redux Firestore](https://github.com/prescottprue/redux-firestore)
   - [Firebase Auth Playlist](https://www.youtube.com/playlist?list=PL4cUxeGkcC9jUPIes_B8vRjn1_GaplOPQ)
-  - [Realtime DB](https://firebase.google.com/docs/database)
+  - [Cloud Firestore](https://firebase.google.com/docs/firestore)
   - [Hosting](https://firebase.google.com/docs/hosting)
   - [Playlist for all Firebase needs](https://www.youtube.com/playlist?list=PL0vfts4VzfNj28Xp5kmNAdIqABNGhTzKF)
   - [Hosting and using the db](https://www.youtube.com/watch?v=VqgTr-nd7Cg&t=9539s&ab_channel=CleverProgrammer)
