@@ -25,5 +25,6 @@ Please refer to the links on the side to view our Proof on Concept and Social No
   - [React D3 Library](https://react-d3-library.github.io/)
   - [Medium: D3 with React](https://medium.com/@Elijah_Meeks/interactive-applications-with-react-d3-f76f7b3ebc71)
   - [Bar Graph](https://bl.ocks.org/d3noob/d805555ee892425cc582dcb245d4fc59)
+- [PWA article](https://medium.com/swlh/converting-existing-react-app-to-pwa-3c7e4e773db3)
 - [Recharts](http://recharts.org/en-US)
 - [Material UI](https://material-ui.com/)
